@@ -28,3 +28,7 @@
 .footer .social-instagram{background:linear-gradient(135deg,#f6a320,#d62976 52%,#8134af)}
 .footer .social-youtube{background:#dc1826}
 @media(prefers-reduced-motion:reduce){.footer .social-icon:hover{transform:none}}
+
+/* Impede expansão de SVG e preserva o tamanho dos botões sociais. */
+.footer .social-icons .social-icon{width:42px!important;height:42px!important;min-width:42px;min-height:42px;max-width:42px;max-height:42px;flex:0 0 42px;overflow:hidden;box-sizing:border-box}
+.footer .social-icons .social-icon svg{width:22px!important;height:22px!important;max-width:22px!important;max-height:22px!important;flex:none;display:block}
