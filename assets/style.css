@@ -16,3 +16,15 @@
 .module-cta{text-align:center;margin-top:28px}
 .module-cta p{font-size:13px;margin-top:14px}
 @media(max-width:760px){.module-grid{grid-template-columns:1fr}.module-card{padding:22px}.module-cta .button{width:100%;font-size:16px}}
+
+/* Canais oficiais da Cursos Livres Online */
+.footer .social-links{margin-top:17px}
+.footer .social-label{display:block;color:var(--muted);font-size:13px;font-weight:700;margin-bottom:8px}
+.footer .social-icons{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.footer .social-icons .social-icon{width:42px;height:42px;border-radius:11px;display:inline-grid;place-items:center;color:#fff;transition:transform .15s,box-shadow .15s}
+.footer .social-icon svg{width:23px;height:23px;display:block}
+.footer .social-icon:hover{transform:translateY(-3px);box-shadow:0 5px 13px #202a3925;text-decoration:none}
+.footer .social-facebook{background:#0866ff}
+.footer .social-instagram{background:linear-gradient(135deg,#f6a320,#d62976 52%,#8134af)}
+.footer .social-youtube{background:#dc1826}
+@media(prefers-reduced-motion:reduce){.footer .social-icon:hover{transform:none}}
